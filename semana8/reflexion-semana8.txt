@@ -1,0 +1,11 @@
+¿Por qué la seguridad digital es importante para proteger plataformas tecnológicas que usan comunidades o procesos participativos?
+
+La seguridad digital es el pilar fundamental para sostener cualquier plataforma tecnológica comunitaria 
+o de participación ciudadana, ya que estos espacios recopilan información personal, opiniones y datos 
+sensibles de poblaciones a menudo vulnerables. Si ocurre un ciberataque o una filtración, el riesgo para los participantes es real, 
+exponiéndolos a represalias, acoso o censura. Además, una brecha de seguridad destruye instantáneamente la confianza, 
+que es el motor de cualquier proceso organizativo; sin ella, las comunidades abandonan las herramientas y se debilita 
+la acción colectiva. Asimismo, esta protección es vital para prevenir el sabotaje o la manipulación de decisiones 
+colectivas por parte de actores malintencionados. Proteger la infraestructura tecnológica asegura que la libertad de expresión 
+y los procesos democráticos se mantengan íntegros. En definitiva, la seguridad digital no es solo una necesidad técnica, 
+sino una obligación ética para garantizar que la tecnología realmente empodere a las personas sin ponerlas en peligro.
